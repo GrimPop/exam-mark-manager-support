@@ -1,0 +1,53 @@
+name: Support request
+description: Ask for help or report a problem with Exam Mark Manager
+title: "[Support] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch. Please do NOT attach or paste real student names or marks. Use made-up names if you need to show an example.
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step were you on?
+      options:
+        - Downloading the template
+        - Filling in the spreadsheet
+        - Uploading the spreadsheet
+        - Getting the summary
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device (optional)
+      placeholder: For example, Chrome on a Windows laptop
+    validations:
+      required: false
+  - type: textarea
+    id: example
+    attributes:
+      label: Example file notes (optional)
+      description: Describe your spreadsheet (for example, number of questions and students). Do not attach files containing real student data.
+    validations:
+      required: false
